@@ -1,0 +1,71 @@
+.dropdown:hover .dropdown-content {
+  display: block;
+  position: absolute;
+}
+
+.dropdown-content:hover {
+  display: block;
+}
+
+.dropdown-two {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.dropdown-content-two {
+  position: absolute;
+  margin-right: 200px;
+}
+
+.dropdown-content-two:hover .dropdown-content-two {
+  display: block;
+  position: absolute;
+}
+
+#dropdown-child {
+  position: absolute;
+  top: 0;
+  margin-left: "1200px";
+  z-index: 10;
+}
+
+nav {
+  position: absolute;
+  width: 100%;
+  z-index: 99;
+}
+
+.heroVideo {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 70%;
+  object-fit: cover;
+  margin-top: -10%;
+}
+
+.subContainer {
+  margin-top: -10%;
+}
+
+/* WhatsApp floating button */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 9999;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background-color: #25d366;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.5);
+}
